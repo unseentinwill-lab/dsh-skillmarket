@@ -1,4 +1,4 @@
-# 技能市场（dsh-skillmaket）
+# 技能市场（dsh-skillmarket）
 
 在 DSH 中发现、安装、解锁和发布技能的独立插件。技能内容来自 [SkillPie](https://skillpie.cn) 与 [Skillhub](https://skillhub.cn)，本插件只保留技能市场功能，不包含插件市场、TokenBank 或微小券功能。
 
@@ -14,12 +14,12 @@
 
 ## 安装
 
-- 从 npm 安装：`dsh plugin --profile <profile> add dsh-skillmaket`
-- 在工作区目录 `dsh-skillmaket` 中用 DSH 的 `plugin_manager install_bundle` 安装
+- 从 npm 安装：`dsh plugin --profile <profile> add dsh-skillmarket`
+- 在工作区目录 `dsh-skillmarket` 中用 DSH 的 `plugin_manager install_bundle` 安装
 
 安装并启用后刷新 DSH 页面：
 
-- 左侧栏出现「技能市场」入口（图标与面板 key 为 `skillmaket`）。
+- 左侧栏出现「技能市场」入口（图标与面板 key 为 `skillmarket`）。
 - 对话输入框输入 `/` 可搜索市场里的技能。
 
 ## 宿主路由
@@ -27,7 +27,7 @@
 插件宿主半导出 Cordis `apply` 函数，向 DSH 本地 Web 服务注册：
 
 ```text
-POST /dsh-skillmaket/api
+POST /dsh-skillmarket/api
 ```
 
 客户端只把该接口用于技能市场的账户、列表、安装、解锁、发布等技能动作。
@@ -44,10 +44,10 @@ skillRoot: ...                 # 本地技能根目录；省略时使用 DSH 的
 
 ## 数据与迁移
 
-- 账户凭据记录为 `dsh-skillmaket/identity`，包含 SkillPie 的 `skillhub` 段和 SkillHub 的 `skillhubSession` 段；首次使用时会尝试读取旧 `dsh-skillhub/identity`、`dsh-skillpie/identity` 记录并迁移 SkillPie 登录态。
+- 账户凭据记录为 `dsh-skillmarket/identity`，包含 SkillPie 的 `skillhub` 段和 SkillHub 的 `skillhubSession` 段；首次使用时会尝试读取旧 `dsh-skillmaket/identity`、`dsh-skillhub/identity`、`dsh-skillpie/identity` 记录并迁移 SkillPie 登录态。
 - SkillHub 手机验证码登录由宿主携带上游 Cookie 完成；验证成功后尝试用该会话创建个人 API Token 一并保存，创建失败时以 Cookie 会话兜底。也可以直接粘贴 Token 登录，Token 只保存在本机凭据记录中，不返回给面板。
-- 已安装技能的元数据文件名为 `.dsh-skillmaket.json`，同时兼容读取旧 `.dsh-skillhub.json`、`.dsh-skillpie.json`。
-- 浏览器本地缓存使用 `dsh-skillmaket.*` 前缀。
+- 已安装技能的元数据文件名为 `.dsh-skillmarket.json`，同时兼容读取旧 `.dsh-skillmaket.json`、`.dsh-skillhub.json`、`.dsh-skillpie.json`。
+- 浏览器本地缓存使用 `dsh-skillmarket.*` 前缀。
 
 ## 许可
 

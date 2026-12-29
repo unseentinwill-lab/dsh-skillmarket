@@ -1,7 +1,7 @@
-# dsh-skillmaket bundle patch.
+# dsh-skillmarket bundle patch.
 #
-# One row: the host serves POST /dsh-skillmaket/api; the client contributes
+# One row: the host serves POST /dsh-skillmarket/api; the client contributes
 # the「技能市场」sidebar panel and slash-command candidates.
 - insert:
-    - id: dsh-skillmaket
-      name: "dsh-skillmaket"
+    - id: dsh-skillmarket
+      name: "dsh-skillmarket"
