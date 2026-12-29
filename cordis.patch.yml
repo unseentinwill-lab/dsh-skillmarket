@@ -4,4 +4,4 @@
 # the「技能市场」sidebar panel and slash-command candidates.
 - insert:
     - id: dsh-skillmarket
-      name: "dsh-skillmarket"
+      name: "@unseentin/dsh-skillmarket"
