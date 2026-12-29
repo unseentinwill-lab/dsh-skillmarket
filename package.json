@@ -1,5 +1,5 @@
 {
-  "name": "dsh-skillmarket",
+  "name": "@unseentin/dsh-skillmarket",
   "version": "1.0.0",
   "description": "技能市场：在 DSH 中浏览、搜索和安装 SkillPie 与 Skillhub 技能，并解锁、发布 SkillPie 技能",
   "type": "module",

@@ -14,8 +14,10 @@
 
 ## 安装
 
-- 从 npm 安装：`dsh plugin --profile <profile> add dsh-skillmarket`
+- 从 npm 安装：`dsh plugin --profile <profile> add @unseentin/dsh-skillmarket`
 - 在工作区目录 `dsh-skillmarket` 中用 DSH 的 `plugin_manager install_bundle` 安装
+
+> npm 不允许发布与已有 `dsh-skill-market` 过于相似的无作用域包名，因此 npm 包使用 `@unseentin` 作用域；插件 ID、宿主路由和 GitHub 仓库名仍是 `dsh-skillmarket`。
 
 安装并启用后刷新 DSH 页面：
 
